@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jordan Alands — AI Filmmaker</title>
+<meta name="description" content="Jordan Alands is an AI filmmaker based in Taiwan, making photorealistic cinematic short films: alpine ski series, Chinese historic landmarks, Baltic and Alps aerials.">
+<style>
+  :root{
+    --bg:#0b0d10; --panel:#12161c; --ink:#ece7dd; --muted:#a7a294;
+    --accent:#d9a441; --line:#262c35;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);
+    font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  header.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;
+    background:linear-gradient(to top,rgba(11,13,16,.96) 4%,rgba(11,13,16,.25) 45%,rgba(11,13,16,.15)),
+               url('assets/hero-ski-dusk.jpg') center/cover no-repeat}
+  .hero-inner{padding:0 0 72px}
+  .kicker{font-family:Helvetica,Arial,sans-serif;letter-spacing:.35em;
+    text-transform:uppercase;font-size:12px;color:var(--accent);margin-bottom:18px}
+  h1{font-size:clamp(44px,8vw,84px);font-weight:400;line-height:1.05}
+  .tagline{font-size:clamp(18px,2.6vw,24px);color:#d8d2c4;max-width:640px;margin-top:20px}
+  nav{font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:.18em;
+    text-transform:uppercase;margin-top:36px;display:flex;gap:28px;flex-wrap:wrap}
+  nav a{color:var(--ink)}
+  nav a:hover{color:var(--accent);text-decoration:none}
+
+  section{padding:84px 0 8px}
+  h2{font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:.35em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:28px}
+  .about p{font-size:19px;max-width:760px;color:#ddd7c9}
+  .about p+p{margin-top:16px}
+
+  .work{padding:56px 0;border-top:1px solid var(--line)}
+  .work:first-of-type{border-top:none;padding-top:8px}
+  .work h3{font-size:clamp(28px,4vw,40px);font-weight:400}
+  .meta{font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--muted);margin:10px 0 18px}
+  .work p{max-width:720px;color:#d8d2c4;font-size:17px}
+  .frames{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+  .frames.three{grid-template-columns:1fr 1fr 1fr}
+  .frames img{width:100%;height:100%;object-fit:cover;display:block;
+    aspect-ratio:16/9;background:var(--panel)}
+  @media(max-width:720px){.frames,.frames.three{grid-template-columns:1fr}}
+
+  .lantern{border:1px solid var(--line);margin-top:28px;padding:56px 40px;
+    background:radial-gradient(ellipse 420px 240px at 50% 78%,rgba(217,84,41,.38),rgba(217,84,41,0) 70%),
+               linear-gradient(to bottom,#0d1016,#141021 60%,#1a0f14);
+    text-align:center}
+  .lantern .flame{font-size:15px;letter-spacing:.35em;text-transform:uppercase;
+    font-family:Helvetica,Arial,sans-serif;color:#e8b04b}
+  .lantern p{margin:16px auto 0;max-width:560px}
+
+  footer{padding:84px 0 64px;border-top:1px solid var(--line);margin-top:72px}
+  footer .big{font-size:clamp(26px,4vw,38px)}
+  footer p{color:var(--muted);margin-top:14px;font-size:15px}
+  .fine{font-family:Helvetica,Arial,sans-serif;font-size:12px;color:#6d6a5f;
+    margin-top:48px;letter-spacing:.08em}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-inner">
+    <div class="kicker">AI Filmmaker · Taiwan</div>
+    <h1>Jordan Alands</h1>
+    <p class="tagline">Photorealistic cinematic short films made with AI —
+      natural light, real physics, no dialogue. Just image and atmosphere.</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#works">Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="about" id="about">
+    <h2>About</h2>
+    <p>I make short cinematic films with generative AI tools, directing them
+      the way a camera crew would be directed: one continuous shot at a time,
+      golden-hour light against cool blue shadow, subtle film grain, and only
+      the ambient sound the scene itself would make.</p>
+    <p>My recent work moves between three landscapes — alpine snow, the
+      historic architecture of China, and the Baltic coast — and is now
+      growing into story-driven shorts. Every frame on this page is taken
+      directly from the finished films.</p>
+  </section>
+
+  <section id="works">
+    <h2>Selected Works</h2>
+
+    <article class="work">
+      <h3>The Red Skier — Ski Series</h3>
+      <div class="meta">Cinematic single shots · 16:9 · No dialogue</div>
+      <p>A lone skier in a red suit and red helmet carves through alpine
+        powder at golden dusk. A numbered series of five-second continuous
+        takes — landings, S-turns from directly overhead, telephoto apex
+        shots — held together by one character, one light, and the sound of
+        skis cutting snow.</p>
+      <div class="frames">
+        <img src="assets/ski-red-carve.jpg" alt="Red-suited skier carving a steep slope in warm dusk light">
+        <img src="assets/ski-blue-hour.jpg" alt="Red skier descending through blue-hour snow and pine forest">
+      </div>
+    </article>
+
+    <article class="work">
+      <h3>Chinese Historic Landmarks</h3>
+      <div class="meta">Aerial cinematography · Golden hour to night</div>
+      <p>Slow aerial flights over the Forbidden City, the Great Wall, the
+        Temple of Heaven, the Potala Palace and other landmarks, shot as if
+        by a documentary drone crew at first and last light. Architecture
+        carries the story: glazed tile, marble terraces, lanterns coming on
+        as the sky goes dark.</p>
+      <div class="frames three">
+        <img src="assets/landmarks-forbidden-city.jpg" alt="Forbidden City rooftops in purple dusk light">
+        <img src="assets/landmarks-terrace.jpg" alt="Marble terraces of a Forbidden City hall at sunrise">
+        <img src="assets/landmarks-night-tower.jpg" alt="Illuminated historic tower with red lanterns at night">
+      </div>
+    </article>
+
+    <article class="work">
+      <h3>Baltic &amp; Alps Aerials</h3>
+      <div class="meta">Coast and high mountains · Drone perspective</div>
+      <p>Two aerial series at opposite ends of the water cycle: the Baltic
+        Sea — dunes, lighthouses, fishing villages and a low sun over open
+        water — and the winter Alps, where snowboarders and skiers cross
+        glacial valleys under a burning sky.</p>
+      <div class="frames three">
+        <img src="assets/baltic-sunset.jpg" alt="Sunset reflecting on the Baltic Sea">
+        <img src="assets/baltic-dunes.jpg" alt="Wind-shaped sand dunes above the Baltic coast">
+        <img src="assets/alps-snowboarder.jpg" alt="Snowboarder silhouetted against a golden alpine sun">
+      </div>
+    </article>
+
+    <article class="work">
+      <h3>The Lantern Keeper</h3>
+      <div class="meta">Story short · In development</div>
+      <p>A seven-year-old boy carries a red paper lantern through China's
+        historic landmarks from dusk into night, to light the first lamp on
+        the tower. A wordless story short in ten scenes, currently in
+        development — each scene ends on the lantern's flame, and the next
+        begins from it.</p>
+      <div class="lantern">
+        <div class="flame">In Development</div>
+        <p>One small light, carried across a thousand years of architecture.</p>
+      </div>
+    </article>
+  </section>
+
+  <footer id="contact">
+    <h2>Contact</h2>
+    <p class="big"><a href="mailto:jordan-muse-9161@muse.ai">jordan-muse-9161@muse.ai</a></p>
+    <p>Based in Taiwan. Open to festivals, competitions and collaborations
+      in AI cinema.</p>
+    <p class="fine">© 2026 Jordan Alands. All films and frames on this page
+      are original works created with AI tools.</p>
+  </footer>
+
+</main>
+</body>
+</html>
